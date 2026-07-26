@@ -1,0 +1,27 @@
+{
+  "area_por_uso": {
+    "residencial": 339771.8,
+    "equipamiento": 118660.9,
+    "comercial": 241950.6,
+    "areas_verdes": 16003.6
+  },
+  "pct_por_uso": {
+    "residencial": 47.43,
+    "equipamiento": 16.56,
+    "comercial": 33.77,
+    "areas_verdes": 2.23
+  },
+  "count_por_uso": {
+    "residencial": 62,
+    "equipamiento": 10,
+    "comercial": 26,
+    "areas_verdes": 2
+  },
+  "total_area_m2": 716386.9,
+  "poblacion_total": 15043,
+  "areas_verdes_m2": 6230.8,
+  "m2_verde_hab": 0.41,
+  "deficit_oms_m2": 129156.2,
+  "n_equip_educacion": 3,
+  "n_equip_salud": 9
+}

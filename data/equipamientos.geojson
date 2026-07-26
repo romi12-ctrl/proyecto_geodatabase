@@ -1,0 +1,209 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.95491799915033,
+          -3.2605874631433456
+        ]
+      },
+      "properties": {
+        "nombre": "Cruz_roja",
+        "tipo": "salud",
+        "subtipo": "hospital",
+        "capacidad": 60
+      },
+      "id": 1
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.95418087819773,
+          -3.26115498457253
+        ]
+      },
+      "properties": {
+        "nombre": "Clinica_Dolorosa",
+        "tipo": "salud",
+        "subtipo": "hospital",
+        "capacidad": 25
+      },
+      "id": 2
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.95373999388555,
+          -3.2611394793070123
+        ]
+      },
+      "properties": {
+        "nombre": "Clinica_Internacional",
+        "tipo": "salud",
+        "subtipo": "hospital",
+        "capacidad": 20
+      },
+      "id": 3
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.95342627025869,
+          -3.2615250214399847
+        ]
+      },
+      "properties": {
+        "nombre": "Clinica_de_especialidades",
+        "tipo": "salud",
+        "subtipo": "hospital",
+        "capacidad": 15
+      },
+      "id": 4
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.95360726781738,
+          -3.260856563283469
+        ]
+      },
+      "properties": {
+        "nombre": "Laboratorio_Clinico_Solidario",
+        "tipo": "salud",
+        "subtipo": "hospital",
+        "capacidad": 40
+      },
+      "id": 5
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.95347736960275,
+          -3.2601417906359242
+        ]
+      },
+      "properties": {
+        "nombre": "Teofilo_Davila",
+        "tipo": "salud",
+        "subtipo": "hospital",
+        "capacidad": 130
+      },
+      "id": 6
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.95423735953362,
+          -3.259500436220156
+        ]
+      },
+      "properties": {
+        "nombre": "Centro_de_salud_Mabel_Estupiñan",
+        "tipo": "salud",
+        "subtipo": "hospital",
+        "capacidad": 50
+      },
+      "id": 7
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.95395550634676,
+          -3.2590036574212573
+        ]
+      },
+      "properties": {
+        "nombre": "SOLCA",
+        "tipo": "salud",
+        "subtipo": "hospital",
+        "capacidad": 45
+      },
+      "id": 8
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.94526523829754,
+          -3.258549359443824
+        ]
+      },
+      "properties": {
+        "nombre": "Escuela_DrJose_Jaramillo_Montoya",
+        "tipo": "educacion",
+        "subtipo": "escuela_colegio",
+        "capacidad": 550
+      },
+      "id": 9
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.94343539131276,
+          -3.25651192085731
+        ]
+      },
+      "properties": {
+        "nombre": "Traumatologica",
+        "tipo": "salud",
+        "subtipo": "hospital",
+        "capacidad": 20
+      },
+      "id": 10
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.94814058721848,
+          -3.2529891619249716
+        ]
+      },
+      "properties": {
+        "nombre": "Colegio_Enriquez_Coello",
+        "tipo": "educacion",
+        "subtipo": "colegio",
+        "capacidad": 450
+      },
+      "id": 11
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.94879861867638,
+          -3.2555290311754175
+        ]
+      },
+      "properties": {
+        "nombre": "Rosa_Serrano_de_Madero",
+        "tipo": "educacion",
+        "subtipo": "escuela_colegio",
+        "capacidad": 800
+      },
+      "id": 12
+    }
+  ]
+}

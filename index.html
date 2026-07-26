@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geovisualizador de Uso del Suelo — Machala</title>
+<meta name="description" content="Mapa web interactivo del uso del suelo de Machala, El Oro. Proyecto STEAM de geomática: geodatabase, análisis espacial y publicación web.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <h1>Geovisualizador · Uso del Suelo</h1>
+    </div>
+    <div class="subtitle">Machala&nbsp;·&nbsp;El Oro&nbsp;·&nbsp;Ecuador</div>
+    <div class="meta">
+      SRC EPSG:32717 (UTM 17S) → WGS84<br>
+      Proyecto STEAM de Geomática
+    </div>
+  </header>
+
+  <div class="body-grid">
+
+    <aside id="sidebar">
+
+      <div class="panel">
+        <h2><span class="idx">01</span> Mapa base</h2>
+        <div class="basemap-row">
+          <button data-base="positron" class="active">Claro</button>
+          <button data-base="osm">OSM</button>
+          <button data-base="sat">Satélite</button>
+        </div>
+        <h2 style="margin-top:.8rem"><span class="idx">02</span> Capas</h2>
+        <div id="layer-list"></div>
+      </div>
+
+      <div class="panel">
+        <h2><span class="idx">03</span> Cálculo STEAM · Ocupación del suelo</h2>
+        <div class="stat-block">
+          <div class="stat-label">Superficie clasificada</div>
+          <div class="stat-value" id="stat-area-total">—</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-label">Población estimada</div>
+          <div class="stat-value" id="stat-poblacion">—</div>
+        </div>
+        <div class="donut-chart-row">
+          <div class="donut" id="uso-donut">
+            <div class="donut-center">
+              <span class="val" id="uso-donut-val">—</span>
+              <span class="lbl">ha totales</span>
+            </div>
+          </div>
+          <div class="donut-legend" id="uso-legend"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2><span class="idx">04</span> Área verde / habitante</h2>
+        <div class="gauge-row">
+          <div class="gauge-ring" id="oms-gauge-ring">
+            <div class="gauge-center">
+              <span class="val" id="oms-gauge-val">—</span>
+              <span class="unit">m²/hab</span>
+            </div>
+          </div>
+          <div class="gauge-side">
+            <div class="row"><span>Área verde total</span><b id="oms-verde-total">—</b></div>
+            <div class="row"><span>Requerido (9 m²/hab OMS)</span><b id="oms-requerido">—</b></div>
+            <span class="gauge-pct-tag" id="oms-flag">calculando…</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2><span class="idx">05</span> Accesibilidad a equipamientos</h2>
+        <p class="access-hint">
+          Distancia euclidiana del centroide de cada lote al equipamiento más cercano.
+          Umbrales de buena accesibilidad: <b>500 m</b> a educación · <b>1000 m</b> a salud.
+          Haz clic en cualquier lote del mapa para ver su ficha catastral con la distancia exacta.
+        </p>
+        <div class="access-donut-grid">
+          <div class="access-donut-card">
+            <div class="access-donut" id="acc-educ-donut">
+              <div class="access-donut-center" id="acc-educ-pct">—</div>
+            </div>
+            <div class="access-donut-info">
+              <div class="t">Educación</div>
+              <div class="n"><b id="acc-educ-n">—</b> sub-servidos</div>
+              <div class="n" id="acc-educ-total">—</div>
+            </div>
+          </div>
+          <div class="access-donut-card">
+            <div class="access-donut" id="acc-salud-donut">
+              <div class="access-donut-center" id="acc-salud-pct">—</div>
+            </div>
+            <div class="access-donut-info">
+              <div class="t">Salud</div>
+              <div class="n"><b id="acc-salud-n">—</b> sub-servidos</div>
+              <div class="n" id="acc-salud-total">—</div>
+            </div>
+          </div>
+        </div>
+        <p class="access-hint" style="margin-top:.6rem">
+          Unidades educativas mapeadas: <b id="acc-n-educ">—</b> · Unidades de salud: <b id="acc-n-salud">—</b>
+        </p>
+      </div>
+
+      <div class="panel" style="border-bottom:none;">
+        <h2><span class="idx">i</span> Fuente</h2>
+        <p class="access-hint">
+          Catastro digitalizado en QGIS (EPSG:32717) · Exportado a GeoPackage y GeoJSON.
+          Cálculos de área y accesibilidad ejecutados en el navegador con Leaflet + Turf.js
+          a partir de los mismos atributos catastrales.
+        </p>
+      </div>
+
+    </aside>
+
+    <main id="map"></main>
+
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/@turf/turf@6/turf.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
